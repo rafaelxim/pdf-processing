@@ -1,0 +1,1 @@
+- This section can open with a simple example: a highlighted sentence in a viewer does not guarantee the model can recover the sentence cleanly.
