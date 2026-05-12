@@ -1,1 +1,1 @@
-- This section can open with a simple example: a highlighted sentence in a viewer does not guarantee the model can recover the sentence cleanly.
+- Companion proof: `examples/highlighted-recovery-proof.js` reads `examples/highlighted-demo.pdf` and logs the fragmented text runs plus a reconstruction pass.

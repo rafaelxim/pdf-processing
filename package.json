@@ -1,0 +1,11 @@
+{
+  "name": "pdf-paper",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pdf:proof": "node examples/highlighted-recovery-proof.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.7.284"
+  }
+}
